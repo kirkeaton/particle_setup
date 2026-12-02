@@ -1,3 +1,5 @@
+# **ARCHIVED** - package no longer maintained
+
 # particle_setup
 
 Flutter library to send commands to Particle devices ([https://www.particle.io/](https://www.particle.io/)).
